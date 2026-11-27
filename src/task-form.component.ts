@@ -42,7 +42,7 @@ import { TaskService } from './task.service';
       padding: 10px;
       border: 1px solid #cbd5e1;
       border-radius: 6px;
-      background: #ffffff;
+      background: #00000;
     }
     .btn-add {
       padding: 10px 16px;
